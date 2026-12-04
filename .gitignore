@@ -4,8 +4,3 @@ devenv.local.nix
 target/
 backups/
 result
-
-
-# Added by cargo
-
-/target
