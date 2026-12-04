@@ -1,0 +1,6 @@
+.devenv/
+.direnv/
+devenv.local.nix
+target/
+backups/
+result
